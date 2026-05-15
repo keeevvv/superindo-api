@@ -1,0 +1,22 @@
+INSERT INTO products (name, type, price) VALUES
+('Sawi Hijau', 'Sayuran', 5000.00),
+('Dada Ayam 500g', 'Protein', 35000.00),
+('Apel Fuji', 'Buah', 12000.00),
+('Keripik Singkong', 'Snack', 15000.00),
+('Wortel Lokal', 'Sayuran', 7000.00),
+('Daging Sapi Sirloin 200g', 'Protein', 55000.00),
+('Pisang Cavendish', 'Buah', 22000.00),
+('Bayam Cabut', 'Sayuran', 4500.00),
+('Ikan Nila Segar', 'Protein', 28000.00),
+('Jeruk Medan', 'Buah', 18000.00),
+('Kacang Atom', 'Snack', 12500.00),
+('Kangkung Segar', 'Sayuran', 3500.00),
+('Telur Ayam 1kg', 'Protein', 30000.00),
+('Mangga Harum Manis', 'Buah', 25000.00),
+('Biskuit Cokelat', 'Snack', 8500.00),
+('Brokoli', 'Sayuran', 13000.00),
+('Udang Vaname', 'Protein', 45000.00),
+('Anggur Merah', 'Buah', 48000.00),
+('Wafer Krim Keju', 'Snack', 9000.00),
+('Kentang Dieng', 'Sayuran', 16000.00)
+ON CONFLICT DO NOTHING;
