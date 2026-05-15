@@ -4,7 +4,7 @@
 
 ### 1. Menggunakan Docker
 
-Metode ini paling efisien karena Docker akan menyiapkan container untuk Aplikasi Go, PostgreSQL, dan Redis secara otomatis.
+Gunakan metode ini jika Anda ingin menjalankan melalui docker-compose.
 
 **Langkah-langkah:**
 
@@ -22,7 +22,7 @@ Metode ini paling efisien karena Docker akan menyiapkan container untuk Aplikasi
 
 ---
 
-### 2. Menggunakan Docker
+### 2. Menjalankan secara lokal
 
 Gunakan metode ini jika Anda ingin menjalankan aplikasi langsung di sistem operasi lokal Anda.
 
